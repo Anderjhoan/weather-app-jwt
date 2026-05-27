@@ -1,0 +1,57 @@
+/* Contenedor principal con fondo claro */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Tarjeta de clima con sombra suave */
+.weather-card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+h1 { color: #0369a1; margin-bottom: 1.5rem; }
+
+.search-form { display: flex; gap: 10px; justify-content: center; margin-bottom: 20px; }
+
+input { padding: 12px; border: 1px solid #bae6fd; border-radius: 8px; width: 100%; outline: none; }
+
+button { padding: 10px 20px; border-radius: 8px; border: none; background: #0284c7; color: white; cursor: pointer; transition: 0.3s; }
+button:hover { background: #0369a1; }
+
+.weather-result { margin-top: 25px; padding-top: 20px; border-top: 1px solid #f0f9ff; }
+.temp-display { font-size: 3rem; font-weight: bold; color: #0284c7; margin: 10px 0; }
+
+.logout-btn { margin-top: 20px; background: #fca5a5; color: #991b1b; }
+.logout-btn:hover { background: #f87171; }
+
+/* Contenedor específico para el Login, igual a tu tarjeta de clima */
+.login-container {
+  background: #1e293b; /* El fondo oscuro que tienes en tu imagen */
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Forzamos a que los elementos internos del LoginForm se centren */
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
